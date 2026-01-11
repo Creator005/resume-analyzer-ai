@@ -1,0 +1,8 @@
+streamlit
+pdfplumber
+PyPDF2
+python-docx
+spacy
+pandas
+scikit-learn
+nltk
